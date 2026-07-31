@@ -1,4 +1,4 @@
-# 🔧 AI Automation Engineer
+# 🔧 Production AI Automation Systems
 
 ### Production agentic systems that replace manual workflows with autonomous pipelines.
 
@@ -6,20 +6,19 @@
 
 ## Who We Are
 
-**Tyrone** builds production AI automation systems for companies that have outgrown fragile scripts, manual approvals, and disconnected tools. Every system is designed at the architecture level, built through agentic pipelines (Hermes + Claude + n8n), and shipped with documentation so your team owns it after launch.
+**Tyrone** builds production AI automation systems for companies that have outgrown fragile scripts, manual approvals, and disconnected tools. Every system is designed at the architecture level, built end-to-end, and shipped with documentation so your team owns it after launch.
 
 | | |
 |---|---|
-| 🏆 **Upwork available** with verified client work | ✨ **Architect-first** — I design, my agent builds, I approve before code ships |
-| 🎓 **Self-built engineer**: UI/UX design → dev → production AI systems | 💻 **Full-stack automation**: Hermes Agent + Claude + n8n + FastAPI + Python |
-| 🤖 **Multi-agent expert**: RAG pipelines, approval orchestration, payment integrations | 🌍 **Global-ready**: webhooks, idempotency, retry logic, audit trails built into every system |
+| 🎓 **Certified: Agentic AI Architecture** — n8n, LLMs, OpenAI, Claude, Ollama, MCP, RAG | 🎓 **Certified: AI Engineering (BMI)** |
+| 🤖 **Multi-agent RAG systems** — ingest, index, retrieve, synthesize | ⚡ **Approval orchestration** — role-based routing, escalation, audit trails |
 
 ---
 
 ## What We Do
 
 ### 🔧 Multi-Agent RAG Systems
-I build research agents that ingest websites and documents, index them in vector databases, and answer questions with structured analysis — all orchestrated visually through n8n.
+We build research agents that ingest websites and documents, index them in vector databases, and answer questions with structured analysis — all orchestrated visually.
 
 **Examples:** Competitive intelligence agents, document Q&A systems, knowledge base assistants, compliance research tools
 
@@ -40,21 +39,21 @@ Scheduled data extraction, transformation, and delivery. Webhook-driven triggers
 
 ---
 
-## Why Clients Choose Me
+## Why Clients Choose Us
 
-✅ **I design before I build** — Every system starts with a map. You approve the architecture before I write a line of code.
+✅ **We design before we build** — Every system starts with a map. You approve the architecture before we write a line of code.
 
-✅ **Full-stack automation, single owner** — Hermes Agent, Claude, n8n, FastAPI, Python — I own the full pipeline, not just one piece.
+✅ **End-to-end delivery, single team** — From discovery to deployment, one team owns the full pipeline.
 
 ✅ **Production habits from day one** — Idempotency, retry logic, audit trails, webhook verification. Every system is built to handle real data.
 
-✅ **Engineer who ships, not a consultant who talks** — I deliver working code with documentation. You own the system after launch.
+✅ **Engineers who ship** — We deliver working systems with documentation. You own the system after launch.
 
-✅ **Built the hard way** — I came from UI/UX design and taught myself production engineering. I know both sides: what users need to see and what the system needs to do.
+✅ **Built the hard way** — From UI/UX design to production engineering. We know both sides: what users need to see and what the system needs to do.
 
 ---
 
-## See My Work
+## See Our Work
 
 📂 **[View Portfolio →](https://github.com/tyeemcai-tech/portfolio)**  
 Detailed case studies with architecture, measurable outcomes, and code: multi-agent RAG systems, approval orchestration, payment pipelines, and data automation.
@@ -94,7 +93,7 @@ Let's talk.
 <div align="center">
 
 **Tyrone**  
-*I design at the architecture level. My agent builds, tests, and proves. I approve before code ships.*
+*Designed at the architecture level. Built end-to-end. Shipped with proof.*
 
 Kenya | Available globally
 
