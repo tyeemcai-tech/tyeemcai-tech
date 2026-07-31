@@ -59,12 +59,6 @@ Scheduled data extraction, transformation, and delivery. Webhook-driven triggers
 📂 **[View Portfolio →](https://github.com/tyeemcai-tech/portfolio)**  
 Detailed case studies with architecture, measurable outcomes, and code: multi-agent RAG systems, approval orchestration, payment pipelines, and data automation.
 
-💻 **[Competitive Research Agent →](https://github.com/tyeemcai-tech/competitive-research-agent)**  
-Multi-agent RAG system — FastAPI + n8n + ChromaDB + Streamlit. Runs fully offline, zero API keys needed.
-
-⚙️ **[n8n Approval Orchestrator →](https://github.com/tyeemcai-tech/n8n-approval-orchestrator)**  
-Role-based approval gateway with multi-step routing, escalation, and full audit trails.
-
 💼 **[Upwork Profile →](https://www.upwork.com/freelancers/~01a5b6dc6d7883f011)**  
 Open for projects — short and long engagements.
 
