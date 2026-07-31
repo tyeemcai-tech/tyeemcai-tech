@@ -31,7 +31,7 @@ Role-based approval gates with multi-step routing, escalation timers, and full a
 ### 🤖 API & Payment Integration
 Production payment pipelines and API integrations with idempotency, retry logic, webhook verification, and full reconciliation. Handles real money.
 
-**Examples:** M-Pesa STK Push and C2B callbacks, Stripe webhook handling, third-party API orchestration
+**Examples:** Stripe webhook handling, third-party API orchestration, payment gateway integrations
 
 ### 🏢 Data Pipelines & Webhook Automation
 Scheduled data extraction, transformation, and delivery. Webhook-driven triggers and stateless microservices that compose into larger workflows.
@@ -65,7 +65,7 @@ Multi-agent RAG system — FastAPI + n8n + ChromaDB + Streamlit. Runs fully offl
 ⚙️ **[n8n Approval Orchestrator →](https://github.com/tyeemcai-tech/n8n-approval-orchestrator)**  
 Role-based approval gateway with multi-step routing, escalation, and full audit trails.
 
-💼 **[Upwork Profile →](https://www.upwork.com/freelancers/~01aadc2626f5544587)**  
+💼 **[Upwork Profile →](https://www.upwork.com/freelancers/~01a5b6dc6d7883f011)**  
 Open for projects — short and long engagements.
 
 ---
@@ -82,7 +82,7 @@ Open for projects — short and long engagements.
 `Git` `Bash` `Linux (Pi, VPS)` `Cloudflare` `GitHub Actions`
 
 **Integrations**  
-`Safaricom Daraja API` `Slack API` `CRM APIs` `Payment Gateways`
+`Slack API` `CRM APIs` `Payment Gateways`
 
 ---
 
@@ -92,9 +92,8 @@ Have a process that should run itself? A pipeline that's one script away from br
 
 Let's talk.
 
-💼 **Upwork:** [View Profile](https://www.upwork.com/freelancers/~01aadc2626f5544587)  
-🐙 **GitHub:** Issues or discussions on any repo  
-𝕏 **X:** @tyeemcai
+💼 **Upwork:** [View Profile](https://www.upwork.com/freelancers/~01a5b6dc6d7883f011)  
+🐙 **GitHub:** Issues or discussions on any repo
 
 ---
 
