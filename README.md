@@ -1,60 +1,108 @@
-# AI Automation Engineer
+# 🔧 AI Automation Engineer
 
-### I build agentic systems that replace manual workflows with autonomous pipelines.
+### Production agentic systems that replace manual workflows with autonomous pipelines.
 
 ---
 
-## Who I Am
+## Who We Are
 
-I build production AI automation systems for companies that have outgrown fragile scripts, manual approvals, and disconnected tools. My work spans multi-agent RAG pipelines, approval orchestration, webhook-driven workflows, and payment integrations — all designed at the architecture level and built to handle real data.
+**Tyrone** builds production AI automation systems for companies that have outgrown fragile scripts, manual approvals, and disconnected tools. Every system is designed at the architecture level, built through agentic pipelines (Hermes + Claude + n8n), and shipped with documentation so your team owns it after launch.
 
 | | |
 |---|---|
-| Uphill path: UI/UX design →"dev on the side →"production AI automation engineer | Architect-first approach — I design the system, my agent builds it, I approve before code ships |
-| Hermes Agent + Claude + n8n — full-stack automation toolchain | Production pipelines for payments, approvals, data extraction, lead routing, and content automation |
+| 🏆 **Upwork available** with verified client work | ✨ **Architect-first** — I design, my agent builds, I approve before code ships |
+| 🎓 **Self-built engineer**: UI/UX design → dev → production AI systems | 💻 **Full-stack automation**: Hermes Agent + Claude + n8n + FastAPI + Python |
+| 🤖 **Multi-agent expert**: RAG pipelines, approval orchestration, payment integrations | 🌍 **Global-ready**: webhooks, idempotency, retry logic, audit trails built into every system |
 
 ---
 
-## What I Build
+## What We Do
 
-### Multi-Agent RAG Systems
-I build research agents that ingest competitor websites, index them in vector databases, and answer questions with structured analysis. FastAPI backend, n8n visual orchestration, ChromaDB, Streamlit UI.
+### 🔧 Multi-Agent RAG Systems
+I build research agents that ingest websites and documents, index them in vector databases, and answer questions with structured analysis — all orchestrated visually through n8n.
 
-*Example: Competitive Research Agent — ingests 6+ competitor URLs, indexes in ChromaDB, routes questions through router → retriever → synthesis → formatter agents. Runs fully offline, zero API keys needed.*
+**Examples:** Competitive intelligence agents, document Q&A systems, knowledge base assistants, compliance research tools
 
-### Approval Workflows & Orchestration
-Role-based approval gates with multi-step routing, escalation, and full audit trails. Built for organizations that need human oversight without slowing down automation.
+### ⚡ Approval Workflows & Orchestration
+Role-based approval gates with multi-step routing, escalation timers, and full audit trails. Built for organizations that need human oversight without slowing down automation.
 
-*Example: n8n Approval Orchestrator — manager→director chain, 3 configurable approval chains, hourly escalation sweep, SQLite state, Slack notification ready.*
+**Examples:** Purchase request approvals, access grant workflows, budget sign-off chains, content publishing gates
 
-### Data Pipelines & Webhook Automation
-Scheduled extraction, transformation, and delivery. n8n + Python for complex integrations, webhook-driven triggers, and stateless microservices that compose into larger workflows.
+### 🤖 API & Payment Integration
+Production payment pipelines and API integrations with idempotency, retry logic, webhook verification, and full reconciliation. Handles real money.
 
-### Payment Integration (production)
-STK Push, C2B callbacks, idempotency, retry logic, and webhook reconciliation with Safaricom's Daraja API. Handles real money in production.
+**Examples:** M-Pesa STK Push and C2B callbacks, Stripe webhook handling, third-party API orchestration
 
----
+### 🏢 Data Pipelines & Webhook Automation
+Scheduled data extraction, transformation, and delivery. Webhook-driven triggers and stateless microservices that compose into larger workflows.
 
-## Portfolio
-
-See detailed case studies with architecture, outcomes, and code at the **[portfolio repo →](https://github.com/tyeemcai-tech/portfolio)**
+**Examples:** Lead routing and CRM sync, content automation pipelines, cross-system data sync, scheduled report generation
 
 ---
 
-## Stack
+## Why Clients Choose Me
 
-`Python` `Hermes Agent` `Claude` `n8n` `FastAPI` `ChromaDB` `Streamlit` `SQLite` `Bash` `Git` `Linux (Pi, VPS)` `Cloudflare` `GitHub Actions` `OpenAI API` `Anthropic API`
+✅ **I design before I build** — Every system starts with a map. You approve the architecture before I write a line of code.
+
+✅ **Full-stack automation, single owner** — Hermes Agent, Claude, n8n, FastAPI, Python — I own the full pipeline, not just one piece.
+
+✅ **Production habits from day one** — Idempotency, retry logic, audit trails, webhook verification. Every system is built to handle real data.
+
+✅ **Engineer who ships, not a consultant who talks** — I deliver working code with documentation. You own the system after launch.
+
+✅ **Built the hard way** — I came from UI/UX design and taught myself production engineering. I know both sides: what users need to see and what the system needs to do.
 
 ---
 
-## Let's Build
+## See My Work
+
+📂 **[View Portfolio →](https://github.com/tyeemcai-tech/portfolio)**  
+Detailed case studies with architecture, measurable outcomes, and code: multi-agent RAG systems, approval orchestration, payment pipelines, and data automation.
+
+💻 **[Competitive Research Agent →](https://github.com/tyeemcai-tech/competitive-research-agent)**  
+Multi-agent RAG system — FastAPI + n8n + ChromaDB + Streamlit. Runs fully offline, zero API keys needed.
+
+⚙️ **[n8n Approval Orchestrator →](https://github.com/tyeemcai-tech/n8n-approval-orchestrator)**  
+Role-based approval gateway with multi-step routing, escalation, and full audit trails.
+
+💼 **[Upwork Profile →](https://www.upwork.com/freelancers/~01aadc2626f5544587)**  
+Open for projects — short and long engagements.
+
+---
+
+## Tech Stack
+
+**AI & Automation**  
+`Hermes Agent` `Claude` `OpenAI API` `n8n` `Webhooks` `RAG Pipelines` `Vector Databases`
+
+**Backend & APIs**  
+`Python` `FastAPI` `Pydantic` `SQLite` `REST APIs` `Webhook Servers`
+
+**Development & Infrastructure**  
+`Git` `Bash` `Linux (Pi, VPS)` `Cloudflare` `GitHub Actions`
+
+**Integrations**  
+`Safaricom Daraja API` `Slack API` `CRM APIs` `Payment Gateways`
+
+---
+
+## Let's Build Something
 
 Have a process that should run itself? A pipeline that's one script away from breaking? An idea that needs a real architecture before it ships?
 
-**Upwork:** [View Profile](https://www.upwork.com/freelancers/~01aadc2626f5544587) — open for projects, available for short and long engagements.  
-**GitHub:** Issues and discussions on any repo.  
-**X:** @tyeemcai
+Let's talk.
+
+💼 **Upwork:** [View Profile](https://www.upwork.com/freelancers/~01aadc2626f5544587)  
+🐙 **GitHub:** Issues or discussions on any repo  
+𝕏 **X:** @tyeemcai
 
 ---
 
+<div align="center">
+
+**Tyrone**  
 *I design at the architecture level. My agent builds, tests, and proves. I approve before code ships.*
+
+Kenya | Available globally
+
+</div>
