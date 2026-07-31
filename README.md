@@ -10,8 +10,8 @@
 
 | | |
 |---|---|
-| 🎓 **Agentic AI Architecture** | 🎓 **AI Engineering** — BMI |
-| 🤖 **Multi-agent RAG pipelines** | ⚡ **Approval orchestration & Data automation** |
+| 🏆 **2x Certified** — Agentic AI Architecture + AI Engineering | 🤖 **6 specialized agents** — multi-agent RAG pipeline |
+| ⚡ **3 approval chains** — standard, sensitive, financial | 📦 **2 production systems** — live code on GitHub |
 
 ---
 
