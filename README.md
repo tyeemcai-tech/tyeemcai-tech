@@ -6,7 +6,7 @@ I build AI automation systems that replace manual workflows with autonomous agen
 
 **Competitive Research Agent** — Multi-agent RAG system for competitive intelligence. FastAPI backend, n8n visual orchestration, ChromaDB vector store, Streamlit dashboard. Runs fully offline. → [Repo](https://github.com/tyeemcai-tech/competitive-research-agent)
 
-**n8n Approval Orchestrator** *(coming soon)* — Workflow engine with multi-step approval gates, role-based routing, and real-time status tracking. Built for organizations that need human oversight without slowing down automation.
+**n8n Approval Orchestrator** — Multi-step approval gateway with role-based routing. FastAPI backend, 3 n8n workflows, SQLite state. Submit → route → approve/reject → escalate. → [Repo](https://github.com/tyeemcai-tech/n8n-approval-orchestrator)
 
 **MPesa Payment Pipeline** — Production payment integration with Safaricom's Daraja API. STK Push, C2B callbacks, idempotency, retry logic, and webhook reconciliation. Handles real money in production.
 
