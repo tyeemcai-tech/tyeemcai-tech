@@ -10,8 +10,8 @@
 
 | | |
 |---|---|
-| 🎓 **Certified: Agentic AI Architecture** — n8n, LLMs, OpenAI, Claude, Ollama, MCP, RAG | 🎓 **Certified: AI Engineering (BMI)** |
-| 🤖 **Multi-agent RAG systems** — ingest, index, retrieve, synthesize | ⚡ **Approval orchestration** — role-based routing, escalation, audit trails |
+| 🎓 **Education** | Agentic AI Architecture — n8n, LLMs, OpenAI, Claude, Ollama, MCP, RAG · AI Engineering (BMI) |
+| 🤖 **Systems Built** | Multi-agent RAG pipelines · Approval orchestration · Data automation |
 
 ---
 
